@@ -1,0 +1,134 @@
+.CV{
+    border: 3px solid;
+    width: 210mm;
+    height: 297mm;
+    font-size: 20px;
+    background-color: rgb(255, 173, 22);
+    position: relative;
+}
+
+.box1{
+    border: 3px;
+    margin-top: 10mm;
+    margin-left: 10mm;
+    margin-right: 10mm;
+}
+
+.box2{
+    border: 3px solid;
+    border-color: darkorange;
+    width: 185mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-left: 10mm;
+    margin-right: 10mm;
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+    text-align: justify;
+    font-size: 20px;
+    padding-bottom: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box3{
+    border: 3px solid;
+    border-color: darkorange;
+    width: 85mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-left: 10mm;
+    margin-right: 9mm;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px;
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+    float: left;
+}
+
+.box4{
+    border: 3px solid;
+    border-color: darkorange;    
+    width: 85mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-right: 10mm;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px;    
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+    overflow: auto;
+}
+
+.box5{
+    border: 3px solid;
+    border-color: darkorange;
+    width: 185mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-left: 10mm;
+    margin-right: 10mm;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px; 
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+}
+
+.box6{
+    border: 3px solid;
+    border-color: darkorange;
+    width: 85mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-bottom: 10mm;
+    margin-left: 10mm;
+    margin-right: 9mm;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px;     
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+    float: left;
+}
+
+.box7{
+    border: 3px solid;
+    border-color: darkorange;
+    width: 85mm;
+    height: 45mm;
+    margin-top: 5mm;
+    margin-bottom: 10mm;
+    margin-right: 10mm;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px;     
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+    overflow: auto;
+}
+
+.fotodiri{
+    /* margin-left: 75mm;
+    margin-right: 75mm; */
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.5);
+}
+
+.bagian{
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+.nama{
+    border:3px;
+    width: 145mm;
+    height: 50mm;
+    font-size: 37px;
+    float: right;
+    overflow: auto;
+    font-weight: bold;
+}
+
+.kontak{
+    font-weight: 500;
+    font-size: 25px;
+    padding-top: 15px;
+}
